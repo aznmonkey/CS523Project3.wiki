@@ -1,14 +1,6 @@
-# Project 3: Generative Adversarial Networks
+# Project 3: GANmons
 CS 523: Multimedia Systems - Generative models for creative intelligence<br>
 Spring 2017<br>
-[http://creativecoding.evl.uic.edu/courses/cs523/](http://creativecoding.evl.uic.edu/courses/cs523/)
-
-For this final assignment, you will design and implement a novel deep learning
-project of your choice. The project should incorporate a generative adversarial
-network (GAN) that synthesizes new multimedia data based on features learned
-from an input training set (or training sets). The project must be implemented in
-TensorFlow, with extensive documentation, including well-commented code and a
-conference-style write-up. 
 
 ## Project Proposal
 We propose that we write a proposal which will propose a project of proposable scale and scope.
